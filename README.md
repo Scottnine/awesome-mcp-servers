@@ -275,6 +275,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://pipedream.com/s.v0/app_Noh9dw/logo/orig" height="14"/> [Slite](https://github.com/fajarmf/slite-mcp) - Model Context Protocol server for Slite integration. Search and retrieve notes, browse note hierarchies, and access content from your Slite workspace.
 - <img src="https://cdn.simpleicons.org/todoist/E44332" height="14"/> [Todoist](https://github.com/abhiz123/todoist-mcp-server) - An MCP server implementation for Todoist, enabling natural language task management.
 - <img src="https://cdn.simpleicons.org/googlekeep/FFBB00" height="14"/> [Google Keep](https://github.com/feuerdev/keep-mcp) - Read, create, update and delete Google Keep notes.
+- <img src="https://filamental.app/favicon.ico" height="14"/> [Filamental](https://github.com/Scottnine/filamental/tree/main/mcp) - Local 3D knowledge graph desktop app. MCP server exposes 12 tools for searching nodes, traversing connections, and reading or writing vault content via the same SQLite index the app uses. Works whether Filamental is running or closed; auto-follows the active vault on world switch. Install: `npm install -g filamental-mcp`. Transport: stdio.
 
 <br />
 
